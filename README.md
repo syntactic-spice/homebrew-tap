@@ -6,6 +6,7 @@
 | ---- | ----------- | --------- |
 | `devsy` | GUI for managing local and cloud devcontainer-based environments | [Devsy](https://github.com/devsy-org/devsy) |
 | `logseq-og` | Markdown version of the Logseq knowledge base. Use the official cask instead for the DB version. | [Logseq](https://github.com/logseq/og) |
+| `silverbullet` | SilverBullet Desktop, a programmable Markdown note-taking app. Free for personal use; work use needs a Pro license. | [SilverBullet](https://silverbullet.md/desktop/download) |
 
 ## Formulae
 
