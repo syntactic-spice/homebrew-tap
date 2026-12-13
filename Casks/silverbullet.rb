@@ -1,11 +1,11 @@
 cask "silverbullet" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.0.1"
-  sha256 arm:          "509274f5df84ba67184fb2ad804cd73cbd32a52862648a6a69a3420acacda217",
-         intel:        "86b06b2b9c4c1e54f3ccd1b756ec2aa9eb832003abd7b2a2032afd155872fac8",
-         arm64_linux:  "2a6d8180bbe5bfe2237ed9e1603b1b42392a692ec8c446f93bfbf486c402915a",
-         x86_64_linux: "6cb2a2f6772dfa43da8e182d5a28805fd27a383f1b3da02c172b9988a94f1798"
+  version "3.0.2"
+  sha256 arm:          "a38b1a4285d62ea97c34df40199db0d4ea98868d700a93fdbdf2b8eff2fb03f1",
+         intel:        "5cdc5e990fdb336c52aa204df924b6752592ef950c1fcbe0de837cc54d3592ad",
+         arm64_linux:  "9b57b468691ce04d72d43a89fc0bfd877414400ebe8431ac2b25882635b18905",
+         x86_64_linux: "2d12c5f804f92d23c8bf349ab8802e89639b8d5c9a39e3c7992a75701c6383cd"
 
   on_macos do
     url "https://release.silverbullet.md/electron/artifacts/#{version}/mac/#{arch}/SilverBullet-#{version}-mac-#{arch}.dmg"
